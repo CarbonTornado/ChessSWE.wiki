@@ -1,0 +1,1 @@
+[Alpha-Beta Pruning](https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning) in combination with [Negamax](https://en.wikipedia.org/wiki/Negamax).
