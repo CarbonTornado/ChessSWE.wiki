@@ -1,0 +1,1 @@
+This Project uses Swing, Junit, AssertJ, Mockito & Gradle.
